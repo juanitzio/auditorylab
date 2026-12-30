@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.juanitzio.twa",
+        "sha256_cert_fingerprints": ["8E:42:48:F7:47:A4:93:E5:5A:E9:91:78:CC:7B:5C:47:5E:21:A3:41:6F:73:78:86:4A:7D:CA:14:5E:D3:D2:3C"]
+      }
+    }]
